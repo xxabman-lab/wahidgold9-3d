@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <title>دليل الرادارات والتوجيه والأسياخ — wahidgold9 3D</title>
+  <style>
+    @page { size: A4; margin: 13mm 12mm; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      direction: rtl;
+      color: #0f172a;
+      background: #ffffff;
+      margin: 0;
+      padding: 0;
+      line-height: 1.62;
+      font-size: 11.5px;
+    }
+    .page-break { page-break-before: always; }
+    .cover {
+      background: linear-gradient(145deg, #020c0a 0%, #052e23 52%, #1e1504 100%);
+      color: #f8fafc;
+      min-height: 266mm;
+      padding: 26mm 18mm;
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      border: 3px solid #10b981;
+    }
+    .cover img.logo {
+      width: 220px;
+      height: 220px;
+      object-fit: contain;
+      border-radius: 26px;
+      border: 3px solid #34d399;
+      background: #000;
+      padding: 8px;
+    }
+    .cover h1 { font-size: 32px; margin: 14px 0 6px; color: #6ee7b7; }
+    .cover h2 { font-size: 19px; margin: 0 0 12px; color: #fde68a; }
+    .pill {
+      display: inline-block;
+      background: rgba(16,185,129,0.2);
+      border: 1px solid #34d399;
+      color: #a7f3d0;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      margin: 3px;
+    }
+    h2.sec-title {
+      background: #052e23;
+      color: #a7f3d0;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border-right: 5px solid #fbbf24;
+      font-size: 15.5px;
+      margin: 0 0 10px;
+    }
+    h3 { color: #065f46; font-size: 13px; margin: 10px 0 5px; border-bottom: 1.5px solid #d1fae5; padding-bottom: 2px; }
+    .shot-box {
+      border: 1.5px solid #94a3b8;
+      border-radius: 10px;
+      padding: 6px;
+      background: #f8fafc;
+      margin: 9px 0 12px;
+      text-align: center;
+    }
+    .shot-box img { width: 100%; max-height: 365px; object-fit: contain; border-radius: 6px; background: #030c0a; display: block; }
+    .shot-caption { font-size: 10.5px; color: #334155; margin-top: 4px; font-weight: 700; }
+    table { width: 100%; border-collapse: collapse; margin: 8px 0 12px; font-size: 10px; }
+    th, td { border: 1px solid #cbd5e1; padding: 5px 6px; text-align: right; vertical-align: top; }
+    th { background: #0f172a; color: #fde68a; }
+    tr:nth-child(even) { background: #f8fafc; }
+    .callout { border-right: 4px solid #f59e0b; background: #fffbeb; padding: 9px 12px; border-radius: 8px; margin: 9px 0; font-size: 11px; }
+    .callout.green { border-right-color: #10b981; background: #ecfdf5; }
+    code { font-family: Consolas, monospace; background: #e2e8f0; padding: 1px 4px; border-radius: 4px; direction: ltr; display: inline-block; font-size: 10px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .card { border: 1px solid #cbd5e1; border-radius: 9px; padding: 9px 11px; background: #f8fafc; }
+  </style>
+</head>
+<body>
+  <!-- COVER -->
+  <div class="cover">
+    <div><span class="pill">ملف خاص بأنظمة الرادار والتوجيه — wahidgold9 3D V2.0</span></div>
+    <div>
+      <img class="logo" src="./assets/logo.jpg" alt="wahidgold9 3D Logo" />
+      <h1>دليل الرادارات والتوجيه والأسياخ</h1>
+      <h2>شاشة الرادار الشعاعي والرنات • تثليث النقطتين • أقوى 4 رادارات GPR • مصفوفة 20 جهازاً عالمياً</h2>
+      <div>
+        <span class="pill">pulseEKKO® / Noggin®</span>
+        <span class="pill">GSSI SIR 4000 DF</span>
+        <span class="pill">MALÅ ProEx + RTA</span>
+        <span class="pill">ImpulseRadar RTS</span>
+      </div>
+    </div>
+    <div style="background:rgba(3,12,10,0.85);border:1px solid #10b981;border-radius:12px;padding:12px 20px;width:100%;font-size:11.5px;color:#d1fae5;">
+      دليل ميداني متكامل يجمع بين <strong>رادار التوجيه الصوتي الداخلي</strong> في wahidgold9 3D وبين <strong>المواصفات والصيغ العلمية الحقيقية</strong> لأقوى أنظمة الرادار الأرضي (GPR) في العالم.
+    </div>
+  </div>
+
+  <!-- PAGE 2: DIRECTIONAL RADAR SWEEP & TRIANGULATION -->
+  <div class="page-break"></div>
+  <h2 class="sec-title">1. شاشة رادار التوجيه الشعاعي والرنات وتثليث الأسياخ (داخل التطبيق)</h2>
+  <p>اضغط زر <strong>«رادار التوجيه»</strong> من الشريط العلوي لفتح شاشة الرادار الشعاعي التفاعلية. تدعم الشاشة نطاقات متعددة (<code>10م / 25م / 50م / 100م</code>)، شعاع مسح دوّار بمعدل <code>60 FPS</code>، بوصلة الجهاز الحية (أو منزلق يدوي)، و<strong>رنات سونار صوتية</strong> تتصاعد شدتها ونبرتها عند مرور الشعاع فوق الهدف أو عند مطابقة زاوية الاتجاه.</p>
+
+  <div class="shot-box">
+    <img src="./assets/screen_radar_sweep.png" alt="شاشة رادار التوجيه والرنات" />
+    <div class="shot-caption">شاشة رادار التوجيه والرنات: شعاع المسح الدوّار، دوائر المسافة بالأمتار، نقاط الأهداف وأعماقها، ووضعا الأهداف الحقيقية وتثليث الأسياخ.</div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <h3>الوضع الأول: رادار الأهداف الحقيقية</h3>
+      <ul>
+        <li>يربط مباشرة كل الأهداف المكتشفة فعلياً من مسح <strong>ERT / GPR / Lorenz Z2</strong>.</li>
+        <li>يعرض لكل هدف: <strong>المسافة بالأمتار</strong>، <strong>زاوية البوصلة (Azimuth°)</strong>، و<strong>العمق</strong>.</li>
+        <li>عندما تدير الهاتف/التابلت نحو زاوية الهدف تظهر شارة <strong>«اتجاه مطابق للهدف»</strong> وتعمل الرنات الصوتية.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>الوضع الثاني: تثليث الأسياخ / البوصلة</h3>
+      <ul>
+        <li>قف عند النقطة <code>A (X1, Y1)</code> وأدخل زاوية الاتجاه المرصودة <code>θ1</code>.</li>
+        <li>امشِ إلى النقطة <code>B (X2, Y2)</code> (مثلاً بعد 10م) وأدخل زاوية <code>θ2</code>.</li>
+        <li>يحسب التطبيق فوراً <strong>نقطة التقاطع الهندسي الدقيقة</strong> ويرسم الشعاعين على شاشة الرادار مع زر إرسال فوري إلى <strong>واتساب والقمر الاصطناعي</strong>!</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="callout">
+    <strong>أمانة علمية إلزامية:</strong> الهواتف الذكية لا تبث أشعة كشف ذهب بعيدة المدى، وأسياخ النحاس التقليدية غير مُثبتة فيزيائياً بمفردها. لذا يُستخدم قسم «تثليث الأسياخ» لتوثيق زوايا البوصلة وحساب التقاطع رياضياً فقط، ويجب <strong>دائماً تأكيد أي نقطة تقاطع</strong> عبر جهاز حقيقي مثل <strong>ESP32 ERT Pro</strong> أو <strong>Lorenz Deepmax Z2</strong> أو أحد رادارات <strong>GPR</strong>.
+  </div>
+
+  <!-- PAGE 3: TOP 4 WORLD GPR RADARS -->
+  <div class="page-break"></div>
+  <h2 class="sec-title">2. دليل أقوى 4 رادارات GPR عالمية مدعومة + مقارنة OKM Gepard</h2>
+
+  <div class="shot-box">
+    <img src="./assets/screen_advisor20.png" alt="دليل التوافق واختيار الرادار" />
+    <div class="shot-caption">شاشة دليل التوافق العالمي داخل التطبيق: مستشار اختيار الرادار حسب طبيعة الأرض + المقارنة الصادقة لأقوى 4 رادارات GPR والـ 20 جهازاً.</div>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>الجهاز</th>
+        <th>نوع الهوائي / الميزة الأقوى</th>
+        <th>التردد ومعدل المسح</th>
+        <th>الحماية</th>
+        <th>الصيغ في wahidgold9 3D</th>
+        <th>متى تختاره؟</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1. pulseEKKO® &amp; Noggin®</strong><br/>(Sensors &amp; Software)</td>
+        <td>قطبان منفصلان متحركان (<strong>True Bistatic</strong>) + دعم CMP/WARR</td>
+        <td>12.5–1000 MHz<br/>Stacking 65,536</td>
+        <td><strong>IP65</strong></td>
+        <td><code>.DT1</code> + <code>.HD</code> + <code>SEG-Y</code></td>
+        <td>الأعماق الكبيرة والكهوف ومعايرة سرعة الموجة الدقيقة.</td>
+      </tr>
+      <tr>
+        <td><strong>2. GSSI SIR 4000 / UtilityScan Pro</strong></td>
+        <td>مزدوج التردد <code>300/800 DF</code> + <code>3200 MLF</code> غير محمي</td>
+        <td>15–2600 MHz<br/><strong>4,000 مسحة/ث</strong></td>
+        <td><strong>IP65</strong></td>
+        <td><code>.DZT</code> + <code>.DZX</code></td>
+        <td>أسرع مسح ميداني مزدوج التردد (عمق + دقة سطحية).</td>
+      </tr>
+      <tr>
+        <td><strong>3. MALÅ GX / ProEx + RTA</strong><br/>(Guideline Geo)</td>
+        <td>هوائي ثعباني مرن <strong>RTA</strong> ينثني فوق الصخور</td>
+        <td>30/50/100–750 MHz<br/>2,000 مسحة/ث</td>
+        <td><strong>IP65</strong></td>
+        <td><code>.RD3</code> / <code>.RD7</code> + <code>.RAD</code></td>
+        <td>الجبال الصخرية، المنحدرات، والأراضي الوعرة مع تصحيح طبوغرافي تلقائي.</td>
+      </tr>
+      <tr>
+        <td><strong>4. ImpulseRadar PinPointR / CrossOver</strong></td>
+        <td>لاسلكي مزدوج القناة بتقنية <strong>RTS</strong> الحديثة</td>
+        <td>400/800 و 70–800 MHz<br/>Wi-Fi + RTK</td>
+        <td><strong>IP65</strong></td>
+        <td><code>.iprb</code> + <code>.iprh</code> + <code>SEG-Y</code></td>
+        <td>أفضل قيمة مقابل سعر مع خفة وزن وربط لاسلكي سريع.</td>
+      </tr>
+      <tr style="background:#fef2f2;">
+        <td><strong>مرجع مقارنة: OKM Gepard GPR 3D</strong></td>
+        <td>هوائي أحادي غير محمي</td>
+        <td>60–300 MHz<br/><strong>~9 مسحات/ث فقط</strong></td>
+        <td><strong style="color:#b91c1c;">IP20</strong></td>
+        <td><code>CSV</code> / RAW Wi-Fi</td>
+        <td>ميزانية محدودة وأرض جافة — دقته وسرعته أقل بكثير من الـ 4 أعلاه.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- PAGE 4: 20 DEVICES SUMMARY & RADAR PHYSICS -->
+  <div class="page-break"></div>
+  <h2 class="sec-title">3. ملخص الـ 16 جهازاً الإضافية + معادلات الرادار والتربة</h2>
+  <table>
+    <thead><tr><th>الفئة</th><th>الأجهزة المدعومة</th><th>الصيغ المدعومة في التطبيق</th></tr></thead>
+    <tbody>
+      <tr><td><strong>رادارات GPR إضافية</strong></td><td>IDS Opera Duo / Stream DP • Leica DS2000/DSX • Radar Systems Zond-12e/Python-3 • US Radar Quantum Imager</td><td><code>.dt</code> • <code>.sgy</code> • <code>.prz</code> • <code>.dxf</code></td></tr>
+      <tr><td><strong>مقاومية واستقطاب (ERT/IP)</strong></td><td>ABEM Terrameter LS 2 • IRIS Syscal Pro • AGI SuperSting R8 • ESP32 ERT Pro</td><td><code>.dat</code> • <code>.s4k</code> • <code>.pro</code> • <code>.stg</code> • JSON/BLE</td></tr>
+      <tr><td><strong>حث نبضي وذهب (PI/VLF)</strong></td><td>Lorenz Deepmax Z2 (Live DLOG) • Minelab GPZ 7000 / GPX 6000</td><td>DLOG CSV • <code>.grd</code> • <code>.gpx</code></td></tr>
+      <tr><td><strong>مغناطيسية (Magnetometers)</strong></td><td>Bartington Grad601-2 • Geometrics G-858 / MagArrow • Sensys MXPDA / MAGDRONE</td><td><code>.xyz</code> • <code>.mag</code> • <code>.grd</code> • CSV</td></tr>
+      <tr><td><strong>FDEM • RTK • Seismic</strong></td><td>GF CMD-Explorer / EM31-MK2 • Emlid Reach RS2+/RS3 • Geometrics Geode / SmartSolo MASW</td><td><code>mS/m CSV</code> • <code>NMEA ($GNGGA/$GNGST)</code> • <code>SEG-Y/Vs</code></td></tr>
+    </tbody>
+  </table>
+
+  <h3>معايرة سرعة الموجة وعمق الاختراق حسب نوع التربة</h3>
+  <table>
+    <thead><tr><th>نوع التربة</th><th>ثابت العزل εr</th><th>السرعة v (m/ns)</th><th>سلوك الرادار GPR والتوصية</th></tr></thead>
+    <tbody>
+      <tr><td>رمل صحراوي جاف</td><td>4.0 – 5.0</td><td>0.134 – 0.150</td><td>ممتاز جداً — اختراق عميق وتوهين ضعيف.</td></tr>
+      <tr><td>صخر جيري / كلسي</td><td>6.5 – 8.5</td><td>0.103 – 0.118</td><td>ممتاز للكهوف والمغارات والغرف الأثرية.</td></tr>
+      <tr><td>تربة مغربية حمراء مختلطة</td><td>9.0 – 12.0</td><td>0.086 – 0.100</td><td>متوسط إلى جيد — فعّل <code>Static Terrain Correction</code>.</td></tr>
+      <tr><td>طين رطب / تربة مالحة</td><td>20 – 30</td><td>0.055 – 0.067</td><td>توهين مرتفع جداً — اعتمد على <strong>ERT</strong> أو السيزمي <strong>MASW</strong>!</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout green">
+    <strong>كيف تضبط عمقك الحقيقي داخل Pro Lab V2.0؟</strong> افتح تبويب <strong>«DSP والسرعة وSTFT»</strong> لمشاهدة مطابقة القوس الراداري التلقائية (<strong>Auto-Hyperbola Velocity Fitting</strong>) وتحديد <code>v</code> و<code>εr</code> و<code>Skin-Depth α (dB/m)</code>، مع اختبار <strong>FDTD Maxwell Simulator</strong> و<strong>Polarity Phase</strong> (فراغ هوائي مقابل معدن/ماء).
+  </div>
+
+  <div class="shot-box">
+    <img src="./assets/diagram_esp32.jpg" style="max-height:260px;" alt="مخطط وحدة ESP32 ERT Pro" />
+    <div class="shot-caption">تكامل وحدة ESP32 ERT Pro الاقتصادية مع أنظمة الرادار لتحقيق تأكيد مزدوج موثوق قبل أي عملية حفر.</div>
+  </div>
+</body>
+</html>

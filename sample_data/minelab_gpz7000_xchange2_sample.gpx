@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Minelab XChange 2 — wahidgold9 3D Sample">
+  <wpt lat="33.532110" lon="-7.584390">
+    <ele>142.4</ele>
+    <name>GPZ_Find_01</name>
+    <cmt>fe=11 co=42 depth=55 coil=GPZ 14x13 Super-D</cmt>
+  </wpt>
+  <wpt lat="33.532135" lon="-7.584350">
+    <ele>142.8</ele>
+    <name>GPZ_Find_02</name>
+    <cmt>fe=12 co=39 depth=72 coil=GPZ 14x13 Super-D</cmt>
+  </wpt>
+  <wpt lat="33.532120" lon="-7.584320">
+    <ele>143.1</ele>
+    <name>CTX_Iron_03</name>
+    <cmt>fe=28 co=14 depth=25 coil=CTX 11</cmt>
+  </wpt>
+</gpx>

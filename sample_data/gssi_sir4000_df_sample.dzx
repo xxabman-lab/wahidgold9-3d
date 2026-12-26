@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DZX>
+  <ScansPerMeter>50</ScansPerMeter>
+  <Channels>2</Channels>
+  <Lat>33.5321</Lat>
+  <Lon>-7.5844</Lon>
+  <Markers>
+    <Mark scan="14">Chamber Wall</Mark>
+    <Mark scan="26">Pipe Crossing</Mark>
+  </Markers>
+</DZX>

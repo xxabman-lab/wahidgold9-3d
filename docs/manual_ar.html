@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <title>دليل استخدام wahidgold9 3D المصوّر الكامل</title>
+  <style>
+    @page { size: A4; margin: 13mm 12mm; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      direction: rtl;
+      color: #0f172a;
+      background: #ffffff;
+      margin: 0;
+      padding: 0;
+      line-height: 1.65;
+      font-size: 12px;
+    }
+    .page-break { page-break-before: always; }
+    .cover {
+      background: linear-gradient(145deg, #060b14 0%, #111827 55%, #2a1805 100%);
+      color: #f8fafc;
+      min-height: 266mm;
+      padding: 26mm 18mm;
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      border: 3px solid #d97706;
+    }
+    .cover img.logo {
+      width: 245px;
+      height: 245px;
+      object-fit: contain;
+      border-radius: 26px;
+      border: 3px solid #fbbf24;
+      background: #000000;
+      padding: 8px;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.65);
+    }
+    .cover h1 {
+      font-size: 36px;
+      margin: 14px 0 6px;
+      color: #fde047;
+      letter-spacing: 0.5px;
+    }
+    .cover h2 {
+      font-size: 20px;
+      margin: 0 0 16px;
+      color: #e2e8f0;
+      font-weight: 700;
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin: 14px 0;
+    }
+    .badge {
+      background: rgba(245, 158, 11, 0.18);
+      border: 1px solid #f59e0b;
+      color: #fde68a;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .cover-meta {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 12px 22px;
+      font-size: 12px;
+      color: #cbd5e1;
+      width: 100%;
+    }
+    h2.sec-title {
+      background: #0f172a;
+      color: #fde047;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border-right: 5px solid #06b6d4;
+      font-size: 16px;
+      margin: 0 0 12px;
+    }
+    h3 {
+      color: #0c4a6e;
+      font-size: 13.5px;
+      margin: 12px 0 6px;
+      border-bottom: 1.5px solid #e2e8f0;
+      padding-bottom: 3px;
+    }
+    .shot-box {
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 6px;
+      background: #f8fafc;
+      margin: 10px 0 14px;
+      text-align: center;
+    }
+    .shot-box img {
+      width: 100%;
+      max-height: 360px;
+      object-fit: contain;
+      border-radius: 6px;
+      background: #060b14;
+      display: block;
+    }
+    .shot-caption {
+      font-size: 10.5px;
+      color: #334155;
+      margin-top: 5px;
+      font-weight: 700;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 8px 0;
+    }
+    .card {
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      padding: 10px 12px;
+      background: #f8fafc;
+    }
+    .card strong { color: #0f172a; }
+    .callout {
+      border-right: 4px solid #f59e0b;
+      background: #fffbeb;
+      padding: 9px 12px;
+      border-radius: 8px;
+      margin: 10px 0;
+      font-size: 11.5px;
+    }
+    .callout.green { border-right-color: #10b981; background: #ecfdf5; }
+    .callout.red { border-right-color: #ef4444; background: #fef2f2; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 12px;
+      font-size: 11px;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 6px 8px;
+      text-align: right;
+    }
+    th { background: #0f172a; color: #fde68a; }
+    tr:nth-child(even) { background: #f8fafc; }
+    code {
+      font-family: Consolas, monospace;
+      background: #e2e8f0;
+      padding: 1px 5px;
+      border-radius: 4px;
+      direction: ltr;
+      display: inline-block;
+      font-size: 10.5px;
+    }
+    .step-list li { margin-bottom: 5px; }
+  </style>
+</head>
+<body>
+  <!-- COVER PAGE -->
+  <div class="cover">
+    <div>
+      <div class="badge" style="display:inline-block;">الدليل الرسمي الشامل والمصوّر — الإصدار V2.0</div>
+    </div>
+    <div>
+      <img class="logo" src="./assets/logo.jpg" alt="wahidgold9 3D Logo" />
+      <h1>WAHIDGOLD9 3D</h1>
+      <h2>الدليل العملي المصوّر لتشغيل التطبيق والفحص بالخطوات وربط الأجهزة</h2>
+      <div class="badge-row">
+        <span class="badge">102 ميزة احترافية</span>
+        <span class="badge">20 جهازاً عالمياً</span>
+        <span class="badge">3D / 4D + AR</span>
+        <span class="badge">Offline-First PWA</span>
+        <span class="badge">عربي / EN / FR</span>
+      </div>
+    </div>
+    <div class="cover-meta">
+      <div><strong>مسار التثبيت على القرص الخارجي:</strong> <code style="background:rgba(245,158,11,0.25);color:#fde68a;border:1px solid #f59e0b;">F:\wahidgold9 3D</code></div>
+      <div><strong>يتضمن هذا الدليل:</strong> طريقة فتح التطبيق على الحاسوب والهاتف والآيباد • جولة الشاشة الرئيسية • الفحص/السكان بالخطوات والمربعات وتحويله إلى 3D • تحديد الموقع بالقمر الاصطناعي وإرساله لواتساب • ربط Lorenz Z2 و ESP32 ERT Pro • مختبر Pro Lab V2.0.</div>
+    </div>
+  </div>
+
+  <!-- CHAPTER 1: HOW TO OPEN -->
+  <div class="page-break"></div>
+  <h2 class="sec-title">الفصل 1: كيف تفتح التطبيق وتثبّته على الحاسوب والهاتف والآيباد</h2>
+  <p>صُمّم برنامج <strong>wahidgold9 3D</strong> ليعمل في <strong>كل المتصفحات والأجهزة</strong> (Windows، macOS، Android، iPhone، iPad) دون حاجة للإنترنت بعد الفتح الأول، وبسرعة فائقة من داخل مجلد القرص الخارجي <code>F:\wahidgold9 3D</code>.</p>
+
+  <div class="grid-2">
+    <div class="card">
+      <h3>🖥️ 1) التشغيل على Windows (الأسهل)</h3>
+      <ol class="step-list">
+        <li>افتح مجلد <code>F:\wahidgold9 3D</code>.</li>
+        <li>اضغط مرتين على الملف: <code>start_wahidgold9.bat</code></li>
+        <li>يفتح المتصفح تلقائياً على الرابط <code>http://localhost:8090</code>.</li>
+        <li>تظهر لك في النافذة السوداء روابط الشبكة المحلية (Wi-Fi) لتفتح التطبيق من الهاتف أو التابلت على نفس الشبكة.</li>
+        <li>إذا ظهر إصدار قديم في المتصفح اضغط <code>Ctrl + Shift + R</code> لتحديث الكاش.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3>📱 2) التثبيت على الهاتف / iPad / الكاميرا AR (HTTPS)</h3>
+      <ol class="step-list">
+        <li>لتثبيت التطبيق كأيقونة مستقلة (PWA) وتشغيل <strong>الكاميرا الحية AR و GPS</strong> على Safari (iOS) وChrome (Android)، شغّل: <code>setup_local_https.bat</code></li>
+        <li>على نظام macOS / Linux شغّل: <code>./setup_local_https.sh</code></li>
+        <li>افتح الرابط المعروض على الهاتف مثل <code>https://192.168.1.XX:8443</code> ووافق مرة واحدة على شهادة الأمان المحلية.</li>
+        <li>اختر <strong>"إضافة إلى الشاشة الرئيسية / Install App"</strong> ليظهر بشعار <strong>wahidgold9 3D</strong> ويعمل دون إنترنت!</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="callout green">
+    <strong>خادم المعالجة المرافق Python DSP (اختياري):</strong> للتسريع الخلفي عبر NumPy / FastAPI يمكنك تشغيل <code>python backend/python_dsp_server.py</code> (يعمل على المنفذ <code>8091</code>)، لكن جميع الخوارزميات الـ 102 تعمل كاملة داخل المتصفح حتى بدون تشغيله.
+  </div>
+
+  <!-- CHAPTER 2: MAIN UI TOUR -->
+  <h3>جولة مصوّرة في الشاشة الرئيسية لـ wahidgold9 3D</h3>
+  <div class="shot-box">
+    <img src="./assets/screen_main_3d.png" alt="الشاشة الرئيسية wahidgold9 3D" />
+    <div class="shot-caption">صورة حقيقية للشاشة الرئيسية: الشعار الرسمي، أزرار السكان ورادار التوجيه وواتساب وPro Lab، العارض الحجمي 3D، شرائح Z/X/Y، وخانات التحليل العلمي.</div>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>الزر / القسم</th><th>الوظيفة العملية</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>فحص / SCAN</strong></td><td>يفتح شاشة المسح الميداني بالخطوات والمربعات والجدول المباشر مع التحويل الفوري إلى مجسم 3D.</td></tr>
+      <tr><td><strong>رادار التوجيه</strong></td><td>شاشة رادار شعاعي متحرك مع رنات سونار صوتية وتثليث زوايا الأسياخ / البوصلة.</td></tr>
+      <tr><td><strong>موقعي / واتساب</strong></td><td>يلتقط موقعك GPS الحقيقي أو إحداثيات أي هدف، يحفظه، ويفتح خريطة القمر الاصطناعي أو يرسله مباشرة لواتساب.</td></tr>
+      <tr><td><strong>Pro Lab</strong></td><td>مختبر الجيوفيزياء المتقدم (Auto-Hyperbola، FDTD Maxwell، Dual-Freq 300/800، Joint Inversion، وتلامس ERT).</td></tr>
+      <tr><td><strong>20 جهازاً / AR / الشمس</strong></td><td>دليل مقارنة أقوى 4 رادارات GPR والـ 20 جهازاً، كاميرا الواقع المعزز، ووضع التباين العالي تحت أشعة الشمس.</td></tr>
+      <tr><td><strong>الخلفية / 102 ميزة / PDF</strong></td><td>رفع أي صورة خلفية مخصّصة، استعراض كتالوج الـ 102 ميزة، وفتح الدليل المصوّر PDF فوراً.</td></tr>
+      <tr><td><strong>مجس الفحص (لمس/ماوس)</strong></td><td>مرّر الماوس أو إصبعك فوق أي جسم ثلاثي الأبعاد أو مقطع 2D لقراءة العمق والمقاومية ونوع المعدن والصخر والزئبق فوراً.</td></tr>
+    </tbody>
+  </table>
+
+  <!-- CHAPTER 3: STEP-BY-STEP SCANNER -->
+  <div class="page-break"></div>
+  <h2 class="sec-title">الفصل 2: كيف تعمل فحص / سكان بالخطوات فوق الهدف وتحوّله إلى 3D</h2>
+  <p>هذا هو القسم الأهم للاستخدام الميداني اليومي: يتيح لك المشي خطوة بخطوة فوق المنطقة المراد فحصها لتظهر <strong>مربعات ملوّنة حية + جدول خطوات مباشر</strong> يبيّن مكان التربة الطبيعية أو الفراغ أو المعدن الثمين أو الحديد أو الماء، ثم تحويلها بضغطة واحدة إلى مجسم 3D.</p>
+
+  <div class="shot-box">
+    <img src="./assets/screen_step_scan.png" alt="شاشة السكان بالخطوات والمربعات" />
+    <div class="shot-caption">شاشة الفحص / السكان بالخطوات: المربعات التفاعلية الملوّنة (يسار) + جدول الخطوات المباشر (يمين) + زر التحويل إلى مجسم 3D في الأسفل.</div>
+  </div>
+
+  <h3>الخطوات العملية الدقيقة للمسح الميداني</h3>
+  <ol class="step-list">
+    <li>اضغط زر <strong>«فحص / SCAN»</strong> الأخضر-الذهبي في الشريط العلوي.</li>
+    <li>اضبط إعدادات الشبكة: الحجم (<code>6×5</code> أو <code>8×6</code> أو <code>10×8</code>)، طول الخطوة (<code>0.5م</code>، <code>1م</code>، <code>2م</code>)، نمط المشي (<code>Zig-Zag</code> ذهاب وإياب)، ومسافة الأقطاب <code>a</code> (مثال: <code>a=4م</code> يعطي عمقاً فعّالاً قرابة <code>2.1م</code>).</li>
+    <li>اختر نوع الحساس: <strong>مدمج (ERT + Lorenz Z2)</strong> أو <strong>ERT فقط</strong> أو <strong>Lorenz Z2 فقط</strong>.</li>
+    <li>قف في المربع الأول <code>(1,1)</code> واضغط الزر الكبير <strong>«فحص / SCAN خطوة (Space)»</strong> أو زر المسافة في لوحة المفاتيح.</li>
+    <li>انتقل مع اتجاه السهم المرشد (يميناً في السطر الأول، ثم يساراً في السطر الثاني عند اختيار Zig-Zag) حتى تكتمل المربعات.</li>
+    <li>يمكنك تفعيل زر <strong>«مشي تلقائي»</strong> للتسجيل المنتظم، أو <strong>«تراجع خطوة»</strong>، أو <strong>«مثال تجريبي»</strong> لتجربة الشاشة فوراً قبل النزول للميدان.</li>
+    <li>بعد تسجيل 3 مربعات على الأقل، اضغط الزر الذهبي <strong>«تحويل المربعات إلى مجسم 3D الآن»</strong> ليُبنى المجسم ثلاثي الأبعاد وتظهر الأهداف المصنّفة فوراً في الشاشة الرئيسية!</li>
+  </ol>
+
+  <h3>دليل ألوان المربعات في جدول الخطوات</h3>
+  <table>
+    <thead>
+      <tr><th>اللون / التصنيف</th><th>المعنى الفيزيائي</th><th>النغمة الصوتية</th></tr>
+    </thead>
+    <tbody>
+      <tr><td style="background:#d1fae5;font-weight:bold;">تربة طبيعية</td><td>مقاومية متوسطة طبيعية (تقريباً 60 – 450 Ω·m) بدون إشارة معدنية قوية.</td><td>نغمة متوسطة هادئة</td></tr>
+      <tr><td style="background:#cffafe;font-weight:bold;">فراغ / غرفة</td><td>قفزة واضحة في المقاومية الكهربائية (<code>&ge; 450 Ω·m</code>) تدل على تجويف أو سرداب أو قبر.</td><td>نغمة صافية عالية</td></tr>
+      <tr><td style="background:#fef3c7;font-weight:bold;">معدن ثمين (غير حديدي)</td><td>إشارة حث نبضي قوية (<code>PI &ge; 38%</code>) مع نسبة حديدية منخفضة (<code>&lt; 50%</code>).</td><td>نغمة ذهبية مميزة</td></tr>
+      <tr><td style="background:#fee2e2;font-weight:bold;">حديد (Ferrous)</td><td>إشارة معدنية حديدية (مسامير، شظايا، حديد سطحي) تُعزل عن الثمين.</td><td>نغمة منخفضة تحذيرية</td></tr>
+      <tr><td style="background:#dbeafe;font-weight:bold;">ماء / رطوبة عالية</td><td>هبوط واضح في المقاومية (<code>&le; 60 Ω·m</code>) يدل على عدسة مائية أو طين رطب.</td><td>نغمة خفيفة</td></tr>
+    </tbody>
+  </table>
+
+  <!-- CHAPTER 4: SATELLITE GPS & WHATSAPP -->
+  <div class="page-break"></div>
+  <h2 class="sec-title">الفصل 3: حفظ الموقع بالقمر الاصطناعي وإرساله مباشرة إلى واتساب</h2>
+  <p>بعد تحديد هدف مهم أو الانتهاء من مسح موقع، يمكنك حفظ إحداثياته الدقيقة والعودة إليه أو إرساله لأي شخص عبر واتساب ليفتح مباشرة على صورة القمر الاصطناعي فوق النقطة المحددة.</p>
+
+  <div class="shot-box">
+    <img src="./assets/screen_satellite_wa.png" alt="تحديد الموقع بالقمر الاصطناعي وواتساب" />
+    <div class="shot-caption">نافذة «موقعي / واتساب»: التقاط GPS الحقيقي، البوصلة الحية للمشي فوق الهدف، الحفظ الدائم في IndexedDB، وزر الإرسال المباشر إلى واتساب.</div>
+  </div>
+
+  <ol class="step-list">
+    <li>اضغط زر <strong>«موقعي / واتساب»</strong> الأخضر في الشريط العلوي.</li>
+    <li>اضغط <strong>«التقاط موقعي GPS الحقيقي»</strong> لأخذ مكان وقوفك، أو اضغط على أي هدف ظاهر في الأزرار السفلية (مثل «غرفة / فراغ #1») لتعبئة إحداثياته وعمقه تلقائياً.</li>
+    <li>اضغط <strong>«حفظ الموقع عندي»</strong> لتخزينه دائماً داخل التطبيق (IndexedDB Vault).</li>
+    <li>اضغط <strong>«إرسال إلى واتساب»</strong> ليُفتح واتساب برسالة جاهزة تحتوي على اسم الموقع، الإحداثيات، العمق، ورابط <strong>Google Maps Satellite (<code>t=k</code>)</strong> المباشر!</li>
+    <li>عند العودة للميدان، فعّل زر <strong>«المشي فوق الهدف (GPS حي)»</strong> ليعرض لك البرنامج المسافة المتبقية بالأمتار وزاوية الاتجاه حتى تقف فوق الهدف مباشرة.</li>
+  </ol>
+
+  <h3>ربط الأجهزة الحقيقية: ESP32 ERT Pro و Lorenz Deepmax Z2</h3>
+  <div class="shot-box">
+    <img src="./assets/screen_hardware.png" alt="نافذة ربط الأجهزة الحية" />
+    <div class="shot-caption">نافذة ربط الأجهزة الحية: اتصال BLE Bluetooth وUSB Serial وWi-Fi WebSocket (للآيباد/الآيفون) + محاكي البث المباشر 3D.</div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <h3>مخطط مصفوفة فينر (ERT Wenner)</h3>
+      <img src="./assets/diagram_wenner.jpg" style="width:100%;border-radius:6px;" alt="Wenner Array" />
+      <p style="font-size:10px;margin:4px 0 0;">الأقطاب الخارجية C1/C2 تحقن التيار، والداخلية P1/P2 تقيس فرق الجهد. العمق الفعّال ≈ <code>0.52 × a</code>.</p>
+    </div>
+    <div class="card">
+      <h3>دمج طبقتي ERT + Lorenz Z2</h3>
+      <img src="./assets/diagram_fusion.jpg" style="width:100%;border-radius:6px;" alt="Sensor Fusion" />
+      <p style="font-size:10px;margin:4px 0 0;">تطابق إشارة معدن غير حديدي من Lorenz Z2 مع حدود فراغ من ERT يرفع شارة <strong>التأكيد المزدوج (Dual Confirmed)</strong>.</p>
+    </div>
+  </div>
+
+  <div class="callout red">
+    <strong>قواعد سلامة كهربائية إلزامية لوحدة ESP32 ERT Pro:</strong> استخدم فقط بطارية <code>12V</code> مع رافع جهد <code>24–48V DC</code> وتيار محصور بين <code>10 و 50 mA</code> (الكود يفصل تلقائياً عند <code>&gt;60 mA</code>). لا تستخدم أبداً كهرباء الشبكة المنزلية! استعمل حساس <code>INA228</code> أو Shunt أرضي للجهود أعلى من <code>26V</code>.
+  </div>
+
+  <!-- CHAPTER 5: PRO LAB & HONEST PHYSICS -->
+  <div class="page-break"></div>
+  <h2 class="sec-title">الفصل 4: مختبر Pro Lab V2.0، تحليل المعادن والزئبق والحجارة، والأمانة العلمية</h2>
+
+  <div class="shot-box">
+    <img src="./assets/screen_prolab.png" alt="مختبر Pro Lab V2.0" />
+    <div class="shot-caption">مختبر الجيوفيزياء المتقدم (Pro Lab V2.0): معالجة GPR المتقدمة، منحنى السرعة التلقائي، طيف STFT، محاكي FDTD، Dual-Freq، وخريطة تلامس الأوتاد.</div>
+  </div>
+
+  <h3>مختصر الوحدات العلمية داخل البرنامج</h3>
+  <ul>
+    <li><strong>تحليل المعادن (Lorenz Z2 6-Channel PI):</strong> يحسب ثابتَي التلاشي (<code>τ</code>) ومؤشر التوصيلية والحديدية، ويعرض نسباً احتمالية صادقة للذهب والفضة والنحاس والبرونز والألمنيوم والحديد.</li>
+    <li><strong>خانة أنواع الزئبق (Mercury Types):</strong> تقيّم التوافق الجيوفيزيائي لـ 5 مركبات حقيقية (<strong>الزنجفر الأحمر α-HgS</strong>، <strong>الزئبق السائل Hg⁰</strong>، <strong>الميتاسينابار β-HgS</strong>، <strong>الملغم الطبيعي</strong>، <strong>الكالوميل Hg₂Cl₂</strong>) مع توضيح صادق أن <em>«الزئبق الأحمر السائل المزعوم» غير مثبت علمياً (0%)</em>.</li>
+    <li><strong>خانة الحجارة والصخور الكريمة (Rocks &amp; Gems):</strong> 11 تكويناً صخرياً ومضيفاً للأحجار الكريمة (الكوارتز، البغماتيت للزمرد، الكيمبرلايت للألماس، الحجر الجيري، البازلت، الغرانيت، النيازك الحديدية...) بخصائص <code>ρ / εr / v / IP</code>.</li>
+    <li><strong>التقارير والتصدير:</strong> تقارير <code>HTML/PDF/Word .doc</code>، ملفات <code>DXF</code> (AutoCAD)، <code>KML</code> (Google Earth)، <code>GeoJSON</code>، <code>Surfer GRD</code>، مجسمات <code>STL/OBJ</code>، وختم سلامة <code>SHA-256</code>.</li>
+    <li><strong>التخصيص:</strong> زر <strong>«الخلفية»</strong> لرفع أي صورة مخصّصة، زر <strong>«الشمس»</strong> للتباين العالي نهاراً، و3 لغات فورية (العربية / English / Français).</li>
+  </ul>
+
+  <div class="callout">
+    <strong>الدليل المرافق:</strong> لمزيد من التفاصيل حول <strong>رادار التوجيه والرنات، تثليث الأسياخ، ومقارنة أقوى 4 رادارات GPR والـ 20 جهازاً عالمياً</strong>، افتح الملف المرافق: <code>دليل_الرادارات_والتوجيه_wahidgold9_3D.pdf</code>.
+  </div>
+
+  <!-- CHAPTER 6: MINELAB GPX 4500 AUDIO BRIDGE & ONLINE/OFFLINE UPDATES -->
+  <div class="page-break"></div>
+  <h2 class="sec-title">الفصل 5 (v6.2 PRO): جسر Minelab GPX 4500 الصوتي الحي ومركز التحديثات (Mise à Jour)</h2>
+
+  <div class="callout amber">
+    <strong>تنويه علمي صادق:</strong> بيانات الجسر الصوتي لأجهزة Minelab (بما فيها GPX 4500) تمثل <strong>شدة وتغيّر الإشارة الصوتية (Audio Signal Anomaly Heatmap 2D/3D)</strong> فوق طنين الخلفية (Threshold)، وليست قياساً مباشراً لعمق بالرادار أو منحنى تلاشي τ بـ 6 قنوات مثل Lorenz Z2.
+  </div>
+
+  <div class="shot-box">
+    <img src="./assets/screen_minelab_audio.png" alt="جسر Minelab GPX 4500 الصوتي الحي" />
+    <div class="shot-caption">شاشة Minelab GPX 4500 &amp; السلسلة (Live Audio-to-3D Bridge): اختيار الصحن، الإعدادات الموصى بها، معايرة الـ Threshold، راسم الموجة + الطيف FFT، وكشف التشبع الصوتي.</div>
+  </div>
+
+  <ol class="step-list">
+    <li>افتح <strong>«ربط الأجهزة الحية»</strong> ثم تبويب <strong>«Minelab GPX 4500 &amp; السلسلة (Audio Bridge)»</strong>.</li>
+    <li>اختر الجهاز من السلسلة الكاملة (<strong>10 أجهزة Minelab</strong>: GPX 4500، GPX 5000، GPX 6000، GPZ 7000، SDC 2300، MANTICORE، CTX 3030، EQUINOX 900/800، X-TERRA PRO/ELITE، GOLD MONSTER 1000) ونوع الصحن المركّب (مثل <code>11" DD</code> أو <code>15x12" Mono</code> أو <code>18" Mono</code> أو <code>Custom</code>).</li>
+    <li>اضبط جهاز GPX 4500 وفق بطاقة الإعدادات الموصى بها: <code>Ground Balance: Fixed</code>، <code>Audio Type: Deep</code>، <code>Motion: Slow</code>، <code>Volume Limit: 12</code>، <code>Iron Reject: OFF</code>.</li>
+    <li>وصّل كابل <strong>6.35mm → 3.5mm / USB-C Attenuator</strong> (أو استعمل جسر <strong>ESP32 اللاسلكي</strong> في <code>firmware/minelab_wireless_audio_bridge/</code> للآيفون)، أو اضغط <strong>«تشغيل محاكي GPX 4500 الصوتي»</strong> للاختبار بدون جهاز.</li>
+    <li>اضغط <strong>«معايرة طنين الخلفية (3 ثوانٍ)»</strong> فوق تربة نظيفة، ثم انتقل عبر <strong>«بدء المسح بالمربعات»</strong> لتحويل قراءات <code>ΔdB / ΔHz / Peak Hold</code> إلى خريطة 3D أو دمجها فوق مسح <strong>ESP32 ERT Pro</strong>!</li>
+  </ol>
+
+  <div class="shot-box">
+    <img src="./assets/screen_updates_hub.png" alt="مركز التحديثات أونلاين وأوفلاين" />
+    <div class="shot-caption">مركز التحديثات أونلاين / أوفلاين (Mise à Jour): مزامنة مستودع الأجهزة والأكواد بختم SHA-256، إضافة أي جهاز جديد لقاعدة بياناتك، خزنة الأكواد، وروابط الآيفون والنشر السحابي.</div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <h3>العمل أونلاين وأوفلاين معاً</h3>
+      <p style="font-size:10px;margin:0;">يعمل التطبيق 100% دون إنترنت عبر PWA وIndexedDB. وعند توفر الإنترنت اضغط زر <strong>«التحديثات»</strong> لجلب آخر الأجهزة والأكواد من <code>updates/registry.json</code> وحفظها تلقائياً لاستخدامها في الميدان.</p>
+    </div>
+    <div class="card">
+      <h3>روابط الآيفون والنشر السحابي</h3>
+      <p style="font-size:10px;margin:0;">محلياً للآيفون: <code>setup_local_https.bat</code> ثم Safari → <strong>Add to Home Screen</strong>. أونلاين عالمياً: ارفع <code>dist/</code> إلى <strong>Vercel</strong> أو <strong>Netlify</strong> (ملفا <code>vercel.json</code> و<code>netlify.toml</code> جاهزان).</p>
+    </div>
+  </div>
+
+  <h3>حلول سريعة للمشاكل الشائعة</h3>
+  <table>
+    <thead><tr><th>المشكلة</th><th>الحل الفوري</th></tr></thead>
+    <tbody>
+      <tr><td>لم تظهر الأيقونة أو الميزة الجديدة بعد التحديث</td><td>اضغط <code>Ctrl + Shift + R</code> في المتصفح لمسح الكاش القديم.</td></tr>
+      <tr><td>GPS أو الكاميرا AR لا يعملان على الهاتف</td><td>افتح التطبيق عبر <code>setup_local_https.bat</code> (رابط <code>https://</code>) وامنح الإذن للمتصفح.</td></tr>
+      <tr><td>قراءات أوتاد ERT مرتفعة جداً (&gt;5kΩ)</td><td>اسكب قليلاً من الماء المالح حول الأوتاد المعلّمة بالأحمر في خريطة تلامس الأوتاد داخل Pro Lab.</td></tr>
+      <tr><td>وجود تشويش سطحي أو خطوط متعرجة</td><td>فعّل <code>Hampel Despike</code> و <code>Zig-Zag Destripe</code> و <code>Median Filter</code> في اللوحة الجانبية.</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

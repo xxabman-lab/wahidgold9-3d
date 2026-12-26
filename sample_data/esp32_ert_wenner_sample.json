@@ -1,0 +1,9 @@
+[
+  {"x": 1, "y": 4, "a": 2, "array": "wenner", "rho": 124.5, "depth": 1.04, "V": 0.247, "I": 25.0, "sp_mv": 1.2, "ip_mvv": 3.5, "contact_ohm": 390, "snr": 97.2, "batt": 12.6},
+  {"x": 3, "y": 4, "a": 4, "array": "wenner", "rho": 195.0, "depth": 2.08, "V": 0.194, "I": 25.0, "sp_mv": 1.5, "ip_mvv": 5.1, "contact_ohm": 410, "snr": 96.8, "batt": 12.6},
+  {"x": 5, "y": 4, "a": 6, "array": "wenner", "rho": 1480.2, "depth": 3.11, "V": 0.981, "I": 25.0, "sp_mv": 2.1, "ip_mvv": 16.4, "contact_ohm": 420, "snr": 95.4, "batt": 12.5},
+  {"x": 7, "y": 4, "a": 6, "array": "wenner", "rho": 1310.8, "depth": 3.11, "V": 0.869, "I": 25.0, "sp_mv": 1.9, "ip_mvv": 14.8, "contact_ohm": 430, "snr": 95.9, "batt": 12.5},
+  {"x": 9, "y": 4, "a": 4, "array": "wenner", "rho": 152.0, "depth": 2.08, "V": 0.151, "I": 25.0, "sp_mv": 1.1, "ip_mvv": 4.2, "contact_ohm": 395, "snr": 97.1, "batt": 12.5},
+  {"x": 2, "y": 8, "a": 8, "array": "wenner", "rho": 38.4, "depth": 4.15, "V": 0.019, "I": 25.0, "sp_mv": 0.8, "ip_mvv": 2.1, "contact_ohm": 260, "snr": 98.0, "batt": 12.5},
+  {"x": 6, "y": 8, "a": 8, "array": "wenner", "rho": 42.1, "depth": 4.15, "V": 0.021, "I": 25.0, "sp_mv": 0.9, "ip_mvv": 2.4, "contact_ohm": 275, "snr": 97.8, "batt": 12.5}
+]

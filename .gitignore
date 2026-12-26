@@ -1,0 +1,25 @@
+# Dependencies & build output
+node_modules/
+dist/
+coverage/
+
+# Local TLS certificates & private keys (never commit!)
+certs/
+*.key
+*.crt
+*.pem
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# Duplicate root copies of Arabic PDFs (canonical copies live in public/docs/)
+دليل_استخدام_wahidgold9_3D.pdf
+دليل_الرادارات_والتوجيه_wahidgold9_3D.pdf

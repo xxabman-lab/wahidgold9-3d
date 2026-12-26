@@ -1,0 +1,28 @@
+{
+  "name": "wahidgold9 3D — Geophysical 3D/4D Fusion",
+  "short_name": "wahidgold9 3D",
+  "description": "Offline-first 3D/4D geophysical imaging workstation for voids, groundwater, mineralization veins, rocks, mercury sulfides, and 20 global geophysical instruments.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#f59e0b",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png?v=6.2",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png?v=6.2",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["utilities", "science", "productivity"]
+}

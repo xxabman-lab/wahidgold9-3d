@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "appVersion": "6.2.0",
+  "minelabSuiteVersion": "2.1.0",
+  "updatedAt": "2026-12-25T22:55:00Z",
+  "releaseNotesAr": "إطلاق الجسر الصوتي الحي Minelab GPX 4500 (Live Audio-to-3D Bridge) + دعم كامل لسلسلة أجهزة Minelab العشرة القوية + جسر ESP32 اللاسلكي للآيفون + مركز التحديثات أونلاين/أوفلاين (Mise à Jour) وإضافة أي جهاز جديد.",
+  "devices": [
+    {
+      "id": "minelab_gpx4500_live",
+      "name": "Minelab GPX 4500 (Live Audio Bridge)",
+      "brand": "Minelab",
+      "category": "PI/VLF",
+      "connectionMode": "Live Audio (Line-In/Mic) + ESP32 Wireless",
+      "freqOrRange": "MPS/DVT/SETA PI • Threshold ΔdB/ΔHz",
+      "coils": "11\" DD, 15x12\" Mono, 18\" Mono, Custom",
+      "formats": "Live Audio, Audio CSV, .wg9",
+      "recommendedSettings": "Ground Balance: Fixed | Audio Type: Deep | Motion: Slow | Volume Limit: 12 | Iron Reject: OFF",
+      "honestNoteAr": "خريطة شذوذ صوتية حرارية 2D/3D (ليست عمق رادار مباشر أو τ بـ 6 قنوات)."
+    },
+    {
+      "id": "minelab_gpx5000_live",
+      "name": "Minelab GPX 5000 (8 Soil Timings)",
+      "brand": "Minelab",
+      "category": "PI/VLF",
+      "connectionMode": "Live Audio + ESP32 Wireless",
+      "freqOrRange": "MPS/DVT/SETA (Fine Gold / Enhance / Sharp)",
+      "coils": "11\" DD, 15x12\" Mono, 18\" Mono, Custom",
+      "formats": "Live Audio, Audio CSV, .wg9",
+      "recommendedSettings": "Timings: Fine Gold / Enhance | Audio: Deep | Motion: Slow | Volume Limit: 12",
+      "honestNoteAr": "دعم كامل لملفات التوقيتات الـ 8 مع الجسر الصوتي."
+    },
+    {
+      "id": "minelab_gpz7000_suite",
+      "name": "Minelab GPZ 7000 (ZVT + XChange 2 GPX)",
+      "brand": "Minelab",
+      "category": "PI/VLF",
+      "connectionMode": "Live Audio + .gpx XChange 2",
+      "freqOrRange": "ZVT Zero Voltage Transmission",
+      "coils": "GPZ 14x13 Super-D, GPZ 19 Super-D",
+      "formats": "Live Audio, .gpx, Audio CSV",
+      "recommendedSettings": "Gold Mode: General / Extra Deep | Audio Smoothing: Low/OFF | Threshold: 24–27",
+      "honestNoteAr": "يجمع بين الجسر الصوتي واستيراد إحداثيات FindPoints من XChange 2."
+    },
+    {
+      "id": "minelab_manticore_ctx",
+      "name": "Minelab MANTICORE / CTX 3030 (FE/CO 2D)",
+      "brand": "Minelab",
+      "category": "PI/VLF",
+      "connectionMode": "Live Audio + FE/CO CSV + .gpx",
+      "freqOrRange": "Multi-IQ+ / FBS 2 Smartfind 2D",
+      "coils": "M11, M15, CTX 11\", CTX 17x13\"",
+      "formats": "Live Audio, FE/CO CSV, .gpx",
+      "recommendedSettings": "Target ID 2D: FE/CO | Threshold: ON | Recovery Speed: 3–5",
+      "honestNoteAr": "استيراد مصفوفة FE/CO ثنائية البعد لتصنيف الحديد مقابل المعادن غير الحديدية."
+    }
+  ],
+  "codePacks": [
+    {
+      "id": "pack_gpx4500_config",
+      "titleAr": "كود وإعدادات معايرة Minelab GPX 4500 (Audio Bridge JSON)",
+      "version": "2.1.0",
+      "language": "json",
+      "filename": "minelab_gpx4500_bridge_preset.json",
+      "descriptionAr": "أحدث معاملات المعايرة وعتبة التشبع (0.98) لـ Web Audio API مع GPX 4500.",
+      "code": "{\n  \"model\": \"gpx4500\",\n  \"constraints\": { \"echoCancellation\": false, \"noiseSuppression\": false, \"autoGainControl\": false },\n  \"clippingThreshold\": 0.98,\n  \"calibrationMs\": 3000,\n  \"emaAlpha\": 0.28,\n  \"recommendedSettings\": {\n    \"Ground Balance\": \"Fixed\",\n    \"Audio Type\": \"Deep\",\n    \"Motion\": \"Slow\",\n    \"Volume Limit\": 12,\n    \"Iron Reject\": \"OFF\"\n  }\n}"
+    },
+    {
+      "id": "pack_esp32_minelab_audio",
+      "titleAr": "كود جسر ESP32 اللاسلكي لأجهزة Minelab (BLE + Wi-Fi للآيفون)",
+      "version": "6.2.0",
+      "language": "cpp",
+      "filename": "minelab_wireless_audio_bridge.ino",
+      "descriptionAr": "يقرأ مخرج سماعة 6.35mm على GPIO34 ويبث ΔdB وΔHz وAnomaly عبر البلوتوث أو Wi-Fi.",
+      "code": "// المسار الكامل داخل المشروع:\n// F:\\\\wahidgold9 3D\\\\firmware\\\\minelab_wireless_audio_bridge\\\\minelab_wireless_audio_bridge.ino\n// أمر المعايرة: CAL | أمر تصفير الذروة: RESET\n// مثال الحزمة المرسلة:\n// {\"type\":\"minelab_audio\",\"rms_db\":-19.4,\"delta_db\":12.6,\"pitch_hz\":448.0,\"delta_hz\":128.0,\"anomaly\":76.2,\"peak\":82.0,\"clip\":false}"
+    },
+    {
+      "id": "pack_esp32_ert_pro",
+      "titleAr": "كود وحدة الفراغات ESP32 ERT Pro (BLE / Serial / Wi-Fi)",
+      "version": "5.0.0",
+      "language": "cpp",
+      "filename": "wahidgold9_ert_pro.ino",
+      "descriptionAr": "قياس المقاومية الظاهرية مع عكس القطبية وSP وIP ودمجه فوق Minelab GPX 4500.",
+      "code": "// المسار الكامل داخل المشروع:\n// F:\\\\wahidgold9 3D\\\\firmware\\\\wahidgold9_ert_pro\\\\wahidgold9_ert_pro.ino\n// أمر المسح: SCAN,X,Y,A,wenner,4\n// أمر فحص تلامس الأوتاد: CHECK_CONTACT"
+    },
+    {
+      "id": "pack_registry_template",
+      "titleAr": "قالب تحديث الأجهزة أونلاين (registry.json)",
+      "version": "1.0.0",
+      "language": "json",
+      "filename": "registry_template.json",
+      "descriptionAr": "ارفع هذا الملف على GitHub/Vercel/Cloudflare لإضافة أجهزة وأكواد جديدة تلقائياً لتطبيقك.",
+      "code": "{\n  \"schemaVersion\": 1,\n  \"appVersion\": \"6.3.0\",\n  \"minelabSuiteVersion\": \"2.2.0\",\n  \"updatedAt\": \"2027-01-01T00:00:00Z\",\n  \"releaseNotesAr\": \"تحديث أجهزة جديدة\",\n  \"devices\": [],\n  \"codePacks\": []\n}"
+    }
+  ]
+}
