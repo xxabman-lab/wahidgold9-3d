@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1730"/>
+      <stop offset="100%" stop-color="#050a14"/>
+    </linearGradient>
+    <linearGradient id="cube" x1="48" y1="48" x2="208" y2="208" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="55%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#bg)"/>
+  <rect x="10" y="10" width="236" height="236" rx="44" stroke="#1f3a63" stroke-width="4"/>
+  <!-- 3D Cube wireframe representing volumetric voxel scan -->
+  <polygon points="128,42 204,84 204,172 128,214 52,172 52,84" fill="#0e223d" fill-opacity="0.7" stroke="url(#cube)" stroke-width="8" stroke-linejoin="round"/>
+  <polyline points="52,84 128,126 204,84" stroke="#22d3ee" stroke-width="6" stroke-linejoin="round"/>
+  <line x1="128" y1="126" x2="128" y2="214" stroke="#22d3ee" stroke-width="6"/>
+  <!-- Gold buried target core -->
+  <polygon points="128,102 158,119 158,153 128,170 98,153 98,119" fill="#f59e0b" fill-opacity="0.92" stroke="#fef08a" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Subsurface sonar rings -->
+  <ellipse cx="128" cy="186" rx="50" ry="12" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="3" stroke-dasharray="6 6"/>
+  <text x="128" y="236" text-anchor="middle" fill="#fbbf24" font-family="Arial, sans-serif" font-weight="800" font-size="22" letter-spacing="1.5">W9·3D</text>
+</svg>
